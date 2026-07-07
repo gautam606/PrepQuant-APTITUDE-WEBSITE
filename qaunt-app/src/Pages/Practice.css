@@ -1,0 +1,191 @@
+.practice-page {
+  min-height: 100vh;
+  background: #f0f4ff;
+}
+
+/* NAVBAR */
+.practice-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #0f1c6b, #1a2e9f);
+  padding: 0 40px;
+  height: 80px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+}
+
+.practice-nav .nav-logo img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.practice-nav-title {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.practice-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-greeting {
+  color: rgba(255,255,255,0.85);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.practice-buttons button {
+  padding: 9px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  background: rgba(255,255,255,0.15);
+  transition: all 0.3s;
+}
+
+.practice-buttons button:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.logout-btn {
+  background: rgba(220,38,38,0.3) !important;
+}
+
+.logout-btn:hover {
+  background: rgba(220,38,38,0.5) !important;
+}
+
+/* HERO */
+.practice-hero {
+  text-align: center;
+  padding: 50px 20px 30px;
+}
+
+.practice-hero h1 {
+  font-size: 38px;
+  color: #0f1c6b;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.practice-hero p {
+  color: #666;
+  font-size: 17px;
+}
+
+/* SUBJECT CARDS */
+.subjects-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  max-width: 900px;
+  margin: 0 auto 50px;
+  padding: 0 20px;
+}
+
+.subject-card {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-top: 5px solid var(--card-color);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.subject-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+}
+
+.card-icon {
+  font-size: 42px;
+  margin-bottom: 16px;
+}
+
+.subject-card h3 {
+  font-size: 22px;
+  color: #0f1c6b;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subject-card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-footer span {
+  font-size: 13px;
+  color: #888;
+  font-weight: 500;
+}
+
+.card-footer button {
+  padding: 8px 20px;
+  background: var(--card-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.card-footer button:hover {
+  opacity: 0.85;
+}
+
+/* STATS */
+.practice-stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 30px 20px 60px;
+}
+
+.stat-card {
+  text-align: center;
+  background: white;
+  padding: 24px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.stat-card span {
+  display: block;
+  font-size: 36px;
+  font-weight: 800;
+  color: #1a2e9f;
+}
+
+.stat-card p {
+  color: #888;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+@media (max-width: 768px) {
+  .subjects-container { grid-template-columns: 1fr; }
+  .practice-nav { padding: 0 16px; }
+  .practice-nav-title { display: none; }
+  .practice-stats { flex-wrap: wrap; gap: 16px; }
+}

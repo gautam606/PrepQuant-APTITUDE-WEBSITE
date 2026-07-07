@@ -1,0 +1,125 @@
+.background-container {
+  position: relative;
+  width: 100%;
+  min-height: 90vh;
+  background: url("https://images.pexels.com/photos/7128752/pexels-photo-7128752.jpeg") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.background-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(15,28,107,0.92) 0%, rgba(26,46,159,0.85) 50%, rgba(11,186,213,0.7) 100%);
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 800px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(11,186,213,0.25);
+  border: 1px solid rgba(11,186,213,0.5);
+  color: #0bbad5;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+.content h1 {
+  font-size: 58px;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+
+.highlight {
+  color: #0bbad5;
+}
+
+.hero-sub {
+  font-size: 18px;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 36px;
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  padding: 16px 36px;
+  background: #0bbad5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  background: #09a0b8;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(11,186,213,0.4);
+}
+
+.btn-secondary {
+  padding: 16px 36px;
+  background: transparent;
+  color: white;
+  border: 2px solid rgba(255,255,255,0.5);
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: white;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.stat span {
+  display: block;
+  font-size: 36px;
+  font-weight: 800;
+  color: #0bbad5;
+}
+
+.stat p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+  margin: 4px 0 0;
+}
+
+@media (max-width: 768px) {
+  .content h1 { font-size: 36px; }
+  .hero-stats { gap: 30px; }
+}

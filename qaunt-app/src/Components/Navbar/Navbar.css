@@ -1,0 +1,125 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #0f1c6b 0%, #1a2e9f 100%);
+  padding: 0 40px;
+  height: 80px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nav-logo img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.3);
+  transition: transform 0.3s;
+}
+
+.nav-logo img:hover {
+  transform: scale(1.05);
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  font-weight: 500;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+  color: #0bbad5;
+  border-bottom-color: #0bbad5;
+}
+
+.login-signup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.welcome-text {
+  color: rgba(255,255,255,0.9);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.login-signup button,
+.user-info button {
+  padding: 9px 22px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.login {
+  background: transparent;
+  color: white;
+  border: 2px solid rgba(255,255,255,0.5) !important;
+}
+
+.login:hover {
+  background: rgba(255,255,255,0.1) !important;
+  border-color: white !important;
+}
+
+.signup {
+  background: #0bbad5 !important;
+  color: white;
+}
+
+.signup:hover {
+  background: #09a0b8 !important;
+  transform: translateY(-1px);
+}
+
+.btn-practice {
+  background: #0bbad5 !important;
+  color: white;
+}
+
+.btn-practice:hover {
+  background: #09a0b8 !important;
+}
+
+.btn-logout {
+  background: rgba(255,255,255,0.15) !important;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.3) !important;
+}
+
+.btn-logout:hover {
+  background: rgba(255,0,0,0.3) !important;
+}
+
+@media (max-width: 768px) {
+  .nav-menu { display: none; }
+  .navbar { padding: 0 20px; }
+  .welcome-text { display: none; }
+}

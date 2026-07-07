@@ -1,0 +1,144 @@
+.about-section {
+  padding: 80px 60px;
+  background: white;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-badge {
+  display: inline-block;
+  background: #e0e7ff;
+  color: #1a2e9f;
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.about-header h2 {
+  font-size: 38px;
+  color: #0f1c6b;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.about-header p {
+  color: #666;
+  font-size: 17px;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 70px;
+}
+
+.feature-card {
+  background: #f8f9ff;
+  border-radius: 16px;
+  padding: 30px 24px;
+  text-align: center;
+  transition: all 0.3s;
+  border: 1px solid #e0e7ff;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(26,46,159,0.12);
+  background: white;
+}
+
+.feature-icon {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.feature-card h3 {
+  font-size: 17px;
+  color: #0f1c6b;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.about-mission {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.mission-left {
+  flex: 1;
+}
+
+.mission-left h3 {
+  font-size: 28px;
+  color: #0f1c6b;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.mission-left p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.mission-stats {
+  display: flex;
+  gap: 40px;
+}
+
+.mission-stats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.mission-stats strong {
+  font-size: 32px;
+  color: #1a2e9f;
+  font-weight: 800;
+}
+
+.mission-stats span {
+  font-size: 14px;
+  color: #888;
+}
+
+.mission-right {
+  flex: 1;
+}
+
+.mission-right img {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+  height: 320px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 1024px) {
+  .features-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .about-section { padding: 50px 20px; }
+  .about-mission { flex-direction: column; }
+  .features-grid { grid-template-columns: 1fr 1fr; }
+  .mission-right { display: none; }
+}

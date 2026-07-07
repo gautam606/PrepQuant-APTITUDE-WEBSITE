@@ -1,0 +1,150 @@
+.topics-page {
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.topics-title {
+  text-align: center;
+  margin: 35px 0 25px;
+  color: #111827;
+  font-size: 32px;
+}
+
+.topics-tabs {
+  width: 90%;
+  margin: 0 auto 25px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.topics-tabs button {
+  padding: 14px 22px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #374151;
+}
+
+.topics-tabs .active {
+  background: #4f46e5;
+  color: white;
+}
+
+.topics-card {
+  width: 90%;
+  margin: 0 auto 40px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.topics-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.topic-main-icon {
+  background: #4f46e5;
+  color: white;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 24px;
+}
+
+.topics-header h2 {
+  margin: 0;
+  color: #111827;
+}
+
+.topics-header p {
+  margin: 5px 0 0;
+  color: #6b7280;
+}
+
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 50px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.topic-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 5px;
+  border-bottom: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.topic-item span {
+  font-size: 20px;
+}
+
+.topic-item p {
+  margin: 0;
+  font-size: 16px;
+  color: #111827;
+}
+
+.topic-item:hover p {
+  color: #4f46e5;
+}
+
+@media (max-width: 768px) {
+  .topics-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .topics-tabs {
+    flex-direction: column;
+  }
+
+  .topics-title {
+    font-size: 26px;
+  }
+}
+
+.logical-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.logical-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logical-item span {
+  font-size: 22px;
+  color: #374151;
+}
+
+.logical-item p {
+  margin: 0;
+  font-size: 20px;
+  color: #111827;
+}
+
+.logical-item:hover {
+  background: #f8fafc;
+}
+
+.logical-item:hover p {
+  color: #4f46e5;
+}

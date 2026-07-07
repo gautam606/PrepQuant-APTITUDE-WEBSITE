@@ -1,0 +1,81 @@
+.cta-section {
+  position: relative;
+  background: url("https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg") no-repeat center center/cover;
+}
+
+.cta-overlay {
+  background: linear-gradient(135deg, rgba(15,28,107,0.95), rgba(11,186,213,0.85));
+  padding: 90px 40px;
+  text-align: center;
+}
+
+.cta-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.cta-content h2 {
+  font-size: 44px;
+  color: white;
+  font-weight: 800;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.cta-content h2 span {
+  color: #0bbad5;
+}
+
+.cta-content p {
+  color: rgba(255,255,255,0.8);
+  font-size: 18px;
+  margin-bottom: 36px;
+}
+
+.cta-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-btn {
+  padding: 16px 40px;
+  background: #0bbad5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cta-btn:hover {
+  background: #09a0b8;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(11,186,213,0.4);
+}
+
+.cta-btn-outline {
+  padding: 16px 40px;
+  background: transparent;
+  color: white;
+  border: 2px solid rgba(255,255,255,0.6);
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cta-btn-outline:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: white;
+}
