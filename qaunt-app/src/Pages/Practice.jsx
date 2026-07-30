@@ -42,8 +42,32 @@ function Practice() {
   const navigate = useNavigate();
   const { user, logout } = useAuth();
 
+  const handleNavigation = (key) => {
+    switch (key) {
+      case "arithmetic":
+        navigate("/practice/arithmetic");
+        break;
+
+      case "logical":
+        navigate("/practice/logical");
+        break;
+
+      case "english":
+        navigate("/practice/english");
+        break;
+
+      case "computer":
+        navigate("/practice/computer");
+        break;
+
+      default:
+        navigate("/practice");
+    }
+  };
+
   return (
     <div className="practice-page">
+      {/* Navbar */}
       <nav className="practice-nav">
         <div
           className="nav-logo"
@@ -57,7 +81,9 @@ function Practice() {
 
         <div className="practice-buttons">
           <span className="user-greeting">👋 {user?.name}</span>
+
           <button onClick={() => navigate("/")}>Home</button>
+
           <button
             className="logout-btn"
             onClick={() => {
@@ -70,50 +96,52 @@ function Practice() {
         </div>
       </nav>
 
+      {/* Hero */}
       <div className="practice-hero">
         <h1>Choose Your Subject</h1>
+
         <p>
           Select a topic to start practicing. Each quiz has 10 questions with
           instant feedback.
         </p>
       </div>
 
+      {/* Subject Cards */}
       <div className="subjects-container">
         {subjects.map((sub) => (
           <div
             key={sub.key}
             className="subject-card"
-            onClick={() => {
-              if (sub.key === "arithmetic") {
-                navigate("/practice/arithmetic");
-              } else if (sub.key === "logical") {
-                navigate("/practice/logical");
-              } else {
-                navigate(`/practice/${sub.key}`);
-              }
-            }}
             style={{ "--card-color": sub.color }}
+            onClick={() => handleNavigation(sub.key)}
           >
             <div className="card-icon">{sub.icon}</div>
+
             <h3>{sub.title}</h3>
+
             <p>{sub.desc}</p>
+
             <div className="card-footer">
               <span>{sub.questions} Questions</span>
+
               <button>Start →</button>
             </div>
           </div>
         ))}
       </div>
 
+      {/* Stats */}
       <div className="practice-stats">
         <div className="stat-card">
           <span>40</span>
           <p>Total Questions</p>
         </div>
+
         <div className="stat-card">
           <span>4</span>
           <p>Subjects</p>
         </div>
+
         <div className="stat-card">
           <span>∞</span>
           <p>Attempts</p>
